@@ -7,7 +7,7 @@ require("dotenv").config();
 
 const http = require("http");
 
-const PORT = Number(process.env.PORT || 3847);
+const PORT = 3847;
 const API_BASE = process.env.VOCALLABS_API_BASE || "https://api.superflow.run/b2b";
 const CLIENT_ID = process.env.VOCALLABS_CLIENT_ID || "";
 const CLIENT_SECRET = process.env.VOCALLABS_CLIENT_SECRET || "";
